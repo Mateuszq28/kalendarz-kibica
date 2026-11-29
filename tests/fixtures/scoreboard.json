@@ -1,0 +1,98 @@
+{
+ "events": [
+  {
+   "id": "401882821",
+   "date": "2026-11-01T13:00Z",
+   "status": {
+    "type": {
+     "id": "28",
+     "name": "STATUS_FULL_TIME",
+     "state": "post",
+     "completed": true,
+     "description": "Full Time",
+     "detail": "FT",
+     "shortDetail": "FT"
+    }
+   },
+   "competitions": [
+    {
+     "timeValid": true,
+     "venue": {
+      "id": "4154",
+      "fullName": "Estadio Coliseum",
+      "address": {
+       "city": "Getafe",
+       "country": "Spain"
+      }
+     },
+     "altGameNote": "LALIGA",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "3",
+       "team": {
+        "id": "2922",
+        "displayName": "Getafe"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "1",
+       "team": {
+        "id": "243",
+        "displayName": "Sevilla"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401882787",
+   "date": "2026-11-29T13:00Z",
+   "status": {
+    "type": {
+     "id": "1",
+     "name": "STATUS_SCHEDULED",
+     "state": "pre",
+     "completed": false,
+     "description": "Scheduled",
+     "detail": "Sun, November 29th at 8:00 AM EST",
+     "shortDetail": "Scheduled"
+    }
+   },
+   "competitions": [
+    {
+     "timeValid": true,
+     "venue": {
+      "id": "9659",
+      "fullName": "Mestalla Stadium",
+      "address": {
+       "city": "Manises",
+       "country": "Spain"
+      }
+     },
+     "altGameNote": "LALIGA",
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "0",
+       "team": {
+        "id": "94",
+        "displayName": "Valencia"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "0",
+       "team": {
+        "id": "97",
+        "displayName": "Osasuna"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

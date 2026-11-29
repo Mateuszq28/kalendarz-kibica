@@ -1,0 +1,634 @@
+{
+ "children": [
+  {
+   "name": "Group A1",
+   "standings": {
+    "entries": [
+     {
+      "team": {
+       "id": "162",
+       "displayName": "Italy"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "pointDifferential",
+        "value": 2,
+        "displayValue": "+2"
+       },
+       {
+        "name": "points",
+        "value": 10,
+        "displayValue": "10"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 10,
+        "displayValue": "10"
+       },
+       {
+        "name": "pointsFor",
+        "value": 12,
+        "displayValue": "12"
+       },
+       {
+        "name": "ties",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "wins",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "3-1-2"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "459",
+       "displayName": "Belgium"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "pointDifferential",
+        "value": 5,
+        "displayValue": "+5"
+       },
+       {
+        "name": "points",
+        "value": 12,
+        "displayValue": "12"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 7,
+        "displayValue": "7"
+       },
+       {
+        "name": "pointsFor",
+        "value": 12,
+        "displayValue": "12"
+       },
+       {
+        "name": "ties",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "wins",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "4-0-2"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "465",
+       "displayName": "Türkiye"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "pointDifferential",
+        "value": -11,
+        "displayValue": "-11"
+       },
+       {
+        "name": "points",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 15,
+        "displayValue": "15"
+       },
+       {
+        "name": "pointsFor",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "ties",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "wins",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "0-0-6"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "478",
+       "displayName": "France"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "pointDifferential",
+        "value": 4,
+        "displayValue": "+4"
+       },
+       {
+        "name": "points",
+        "value": 13,
+        "displayValue": "13"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "pointsFor",
+        "value": 10,
+        "displayValue": "10"
+       },
+       {
+        "name": "ties",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "wins",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "4-1-1"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Group A2",
+   "standings": {
+    "entries": [
+     {
+      "team": {
+       "id": "449",
+       "displayName": "Netherlands"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "pointDifferential",
+        "value": 4,
+        "displayValue": "+4"
+       },
+       {
+        "name": "points",
+        "value": 11,
+        "displayValue": "11"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 10,
+        "displayValue": "10"
+       },
+       {
+        "name": "pointsFor",
+        "value": 14,
+        "displayValue": "14"
+       },
+       {
+        "name": "ties",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "wins",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "3-2-1"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "455",
+       "displayName": "Greece"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "pointDifferential",
+        "value": -4,
+        "displayValue": "-4"
+       },
+       {
+        "name": "points",
+        "value": 11,
+        "displayValue": "11"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 10,
+        "displayValue": "10"
+       },
+       {
+        "name": "pointsFor",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "ties",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "wins",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "3-2-1"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "481",
+       "displayName": "Germany"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "pointDifferential",
+        "value": 8,
+        "displayValue": "+8"
+       },
+       {
+        "name": "points",
+        "value": 11,
+        "displayValue": "11"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "pointsFor",
+        "value": 11,
+        "displayValue": "11"
+       },
+       {
+        "name": "ties",
+        "value": 2,
+        "displayValue": "2"
+       },
+       {
+        "name": "wins",
+        "value": 3,
+        "displayValue": "3"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 1,
+        "displayValue": "1"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "3-2-1"
+       }
+      ]
+     },
+     {
+      "team": {
+       "id": "6757",
+       "displayName": "Serbia"
+      },
+      "stats": [
+       {
+        "name": "gamesPlayed",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "losses",
+        "value": 6,
+        "displayValue": "6"
+       },
+       {
+        "name": "pointDifferential",
+        "value": -8,
+        "displayValue": "-8"
+       },
+       {
+        "name": "points",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "pointsAgainst",
+        "value": 12,
+        "displayValue": "12"
+       },
+       {
+        "name": "pointsFor",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "ties",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "wins",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "advanced",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "deductions",
+        "value": 0,
+        "displayValue": ""
+       },
+       {
+        "name": "ppg",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "rank",
+        "value": 4,
+        "displayValue": "4"
+       },
+       {
+        "name": "rankChange",
+        "value": 0,
+        "displayValue": "0"
+       },
+       {
+        "name": "overall",
+        "displayValue": "0-0-6"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
