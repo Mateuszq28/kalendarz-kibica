@@ -1,4 +1,4 @@
-{"version":1,"generatedAt":"2026-11-29T17:34:15.657Z","buckets":{"f1|2026":{"updatedAt":"2026-11-29T01:35:00.944Z","matches":[
+{"version":1,"generatedAt":"2026-11-30T15:02:34.968Z","buckets":{"f1|2026":{"updatedAt":"2026-11-29T01:35:00.944Z","matches":[
 {"id":"f1-2026-1","comp":"f1","name":"Australian Grand Prix","start":"2026-03-08T04:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL","venue":"Albert Park Grand Prix Circuit, Melbourne, Australia","city":"Melbourne","winner":"George Russell"},
 {"id":"f1-2026-2","comp":"f1","name":"Chinese Grand Prix","start":"2026-03-15T07:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL","venue":"Shanghai International Circuit, Shanghai, China","city":"Shanghai","winner":"Andrea Kimi Antonelli"},
 {"id":"f1-2026-3","comp":"f1","name":"Japanese Grand Prix","start":"2026-03-29T05:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL","venue":"Suzuka Circuit, Suzuka, Japan","city":"Suzuka","winner":"Andrea Kimi Antonelli"},
@@ -21,7 +21,7 @@
 {"id":"f1-2026-20","comp":"f1","name":"Brazilian Grand Prix","start":"2026-11-08T17:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL","venue":"Autódromo José Carlos Pace, São Paulo, Brazil","city":"São Paulo","winner":"Lando Norris"},
 {"id":"f1-2026-21","comp":"f1","name":"Las Vegas Grand Prix","start":"2026-11-22T04:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL","venue":"Las Vegas Strip Street Circuit, Las Vegas, USA","city":"Las Vegas","winner":"Max Verstappen"},
 {"id":"f1-2026-22","comp":"f1","name":"Qatar Grand Prix","start":"2026-11-29T16:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","venue":"Lusail International Circuit, Lusail, Qatar","city":"Lusail"},
-{"id":"f1-2026-23","comp":"f1","name":"Abu Dhabi Grand Prix","start":"2026-12-06T13:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","venue":"Yas Marina Circuit, Abu Dhabi, UAE","city":"Abu Dhabi"}]},"uefa.champions|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"f1-2026-23","comp":"f1","name":"Abu Dhabi Grand Prix","start":"2026-12-06T13:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","venue":"Yas Marina Circuit, Abu Dhabi, UAE","city":"Abu Dhabi"}]},"uefa.champions|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915311","comp":"uefa.champions","start":"2026-11-03T17:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"432","name":"Galatasaray","score":2},"away":
 {"id":"134","name":"VfB Stuttgart","score":0},"venue":"RAMS Park","city":"Istanbul"},
@@ -129,7 +129,7 @@
 {"id":"436","name":"Fenerbahce","score":1},"venue":"Stamford Bridge","city":"London"},
 {"id":"401915373","comp":"uefa.champions","start":"2026-11-25T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"2250","name":"Sporting CP","score":2},"away":
-{"id":"360","name":"Manchester United","score":2},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.champions|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"360","name":"Manchester United","score":2},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.champions|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915290","comp":"uefa.champions","start":"2026-12-08T17:45:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"510","name":"Viking FK","score":null},"away":
 {"id":"142","name":"Feyenoord Rotterdam","score":null},"venue":"Viking Stadion","city":"Stavanger"},
@@ -345,7 +345,7 @@
 {"id":"11420","name":"RB Leipzig","score":1},"venue":"Santiago Bernabéu","city":"Madrid"},
 {"id":"401915391","comp":"uefa.champions","start":"2026-10-21T19:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"2250","name":"Sporting CP","score":2},"away":
-{"id":"4411","name":"LASK Linz","score":3},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.champions|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"4411","name":"LASK Linz","score":3},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.champions|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915364","comp":"uefa.champions","start":"2027-01-19T17:45:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"2980","name":"Bodo/Glimt","score":null},"away":
 {"id":"1068","name":"Atlético Madrid","score":null},"venue":"Aspmyra Stadion","city":"Bodø/Glimt"},
@@ -765,7 +765,7 @@
 {"id":"99","name":"Málaga","score":1},"venue":"Estadio La Cartuja","city":"Sevilla"},
 {"id":"401882822","comp":"esp.1","start":"2026-10-31T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"83","name":"Barcelona","score":6},"away":
-{"id":"96","name":"Alavés","score":1},"venue":"Spotify Camp Nou","city":"Barcelona"}]},"esp.1|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"96","name":"Alavés","score":1},"venue":"Spotify Camp Nou","city":"Barcelona"}]},"esp.1|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882698","comp":"esp.1","start":"2026-12-02T18:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"89","name":"Real Sociedad","score":null},"away":
 {"id":"86","name":"Real Madrid","score":null},"venue":"Reale Arena","city":"San Sebastian"},
@@ -835,36 +835,36 @@
 {"id":"401882772","comp":"esp.1","start":"2026-12-14T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"88","name":"Espanyol","score":null},"away":
 {"id":"85","name":"Celta Vigo","score":null},"venue":"RCDE Stadium","city":"Barcelona"},
-{"id":"401882766","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"96","name":"Alavés","score":null},"away":
-{"id":"3751","name":"Elche","score":null},"venue":"Mendizorrotza","city":"Vitoria-Gasteiz"},
-{"id":"401882765","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"93","name":"Athletic Club","score":null},"away":
-{"id":"244","name":"Real Betis","score":null},"venue":"San Mamés","city":"Bilbao"},
-{"id":"401882762","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"401882758","comp":"esp.1","start":"2026-12-19T13:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"243","name":"Sevilla","score":null},"away":
+{"id":"87","name":"Racing Santander","score":null},"venue":"Ramón Sánchez Pizjuán Stadium","city":"Sevilla"},
+{"id":"401882757","comp":"esp.1","start":"2026-12-19T15:15:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"94","name":"Valencia","score":null},"away":
+{"id":"88","name":"Espanyol","score":null},"venue":"Mestalla Stadium","city":"Manises"},
+{"id":"401882760","comp":"esp.1","start":"2026-12-19T17:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"97","name":"Osasuna","score":null},"away":
+{"id":"102","name":"Villarreal","score":null},"venue":"El Sadar","city":"Pamplona"},
+{"id":"401882762","comp":"esp.1","start":"2026-12-19T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"83","name":"Barcelona","score":null},"away":
 {"id":"89","name":"Real Sociedad","score":null},"venue":"Spotify Camp Nou","city":"Barcelona"},
-{"id":"401882764","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"401882759","comp":"esp.1","start":"2026-12-20T13:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"101","name":"Rayo Vallecano","score":null},"away":
+{"id":"99","name":"Málaga","score":null},"venue":"Estadio de Vallecas","city":"Madrid"},
+{"id":"401882764","comp":"esp.1","start":"2026-12-20T15:15:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"85","name":"Celta Vigo","score":null},"away":
 {"id":"1068","name":"Atlético Madrid","score":null},"venue":"Balaidos","city":"Vigo"},
-{"id":"401882763","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"401882766","comp":"esp.1","start":"2026-12-20T17:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"96","name":"Alavés","score":null},"away":
+{"id":"3751","name":"Elche","score":null},"venue":"Mendizorrotza","city":"Vitoria-Gasteiz"},
+{"id":"401882763","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"90","name":"Deportivo","score":null},"away":
 {"id":"86","name":"Real Madrid","score":null},"venue":"Riazor","city":"La Coruña"},
 {"id":"401882761","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"2922","name":"Getafe","score":null},"away":
 {"id":"1538","name":"Levante","score":null},"venue":"Estadio Coliseum","city":"Getafe"},
-{"id":"401882760","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"97","name":"Osasuna","score":null},"away":
-{"id":"102","name":"Villarreal","score":null},"venue":"El Sadar","city":"Pamplona"},
-{"id":"401882759","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"101","name":"Rayo Vallecano","score":null},"away":
-{"id":"99","name":"Málaga","score":null},"venue":"Estadio de Vallecas","city":"Madrid"},
-{"id":"401882758","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"243","name":"Sevilla","score":null},"away":
-{"id":"87","name":"Racing Santander","score":null},"venue":"Ramón Sánchez Pizjuán Stadium","city":"Sevilla"},
-{"id":"401882757","comp":"esp.1","start":"2026-12-20T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"94","name":"Valencia","score":null},"away":
-{"id":"88","name":"Espanyol","score":null},"venue":"Mestalla Stadium","city":"Manises"}]},"esp.1|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"401882765","comp":"esp.1","start":"2026-12-21T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
+{"id":"93","name":"Athletic Club","score":null},"away":
+{"id":"244","name":"Real Betis","score":null},"venue":"San Mamés","city":"Bilbao"}]},"esp.1|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882821","comp":"esp.1","start":"2026-11-01T13:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"2922","name":"Getafe","score":3},"away":
 {"id":"243","name":"Sevilla","score":1},"venue":"Estadio Coliseum","city":"Getafe"},
@@ -961,15 +961,15 @@
 {"id":"401882794","comp":"esp.1","start":"2026-11-29T15:15:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"90","name":"Deportivo","score":1},"away":
 {"id":"83","name":"Barcelona","score":5},"venue":"Riazor","city":"La Coruña"},
-{"id":"401882795","comp":"esp.1","start":"2026-11-29T17:30:00.000Z","tbd":false,"state":"in","status":"STATUS_FIRST_HALF","home":
-{"id":"85","name":"Celta Vigo","score":0},"away":
-{"id":"102","name":"Villarreal","score":0},"venue":"Balaidos","city":"Vigo"},
-{"id":"401882788","comp":"esp.1","start":"2026-11-29T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"89","name":"Real Sociedad","score":null},"away":
-{"id":"243","name":"Sevilla","score":null},"venue":"Reale Arena","city":"San Sebastian"},
+{"id":"401882795","comp":"esp.1","start":"2026-11-29T17:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
+{"id":"85","name":"Celta Vigo","score":1},"away":
+{"id":"102","name":"Villarreal","score":2},"venue":"Balaidos","city":"Vigo"},
+{"id":"401882788","comp":"esp.1","start":"2026-11-29T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
+{"id":"89","name":"Real Sociedad","score":2},"away":
+{"id":"243","name":"Sevilla","score":4},"venue":"Reale Arena","city":"San Sebastian"},
 {"id":"401882792","comp":"esp.1","start":"2026-11-30T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"88","name":"Espanyol","score":null},"away":
-{"id":"2922","name":"Getafe","score":null},"venue":"RCDE Stadium","city":"Barcelona"}]},"esp.1|202702":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"2922","name":"Getafe","score":null},"venue":"RCDE Stadium","city":"Barcelona"}]},"esp.1|202702":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882706","comp":"esp.1","start":"2027-02-07T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"96","name":"Alavés","score":null},"away":
 {"id":"85","name":"Celta Vigo","score":null},"venue":"Mendizorrotza","city":"Vitoria-Gasteiz"},
@@ -1083,7 +1083,7 @@
 {"id":"94","name":"Valencia","score":null},"venue":"Santiago Bernabéu","city":"Madrid"},
 {"id":"401882667","comp":"esp.1","start":"2027-02-28T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"89","name":"Real Sociedad","score":null},"away":
-{"id":"3751","name":"Elche","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"esp.1|202703":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"3751","name":"Elche","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"esp.1|202703":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882666","comp":"esp.1","start":"2027-03-07T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"96","name":"Alavés","score":null},"away":
 {"id":"93","name":"Athletic Club","score":null},"venue":"Mendizorrotza","city":"Vitoria-Gasteiz"},
@@ -1173,7 +1173,7 @@
 {"id":"90","name":"Deportivo","score":null},"venue":"Mestalla Stadium","city":"Manises"},
 {"id":"401882637","comp":"esp.1","start":"2027-03-21T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"102","name":"Villarreal","score":null},"away":
-{"id":"99","name":"Málaga","score":null},"venue":"Estadio de la Cerámica","city":"Villarreal"}]},"esp.1|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"99","name":"Málaga","score":null},"venue":"Estadio de la Cerámica","city":"Villarreal"}]},"esp.1|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882755","comp":"esp.1","start":"2027-01-03T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"85","name":"Celta Vigo","score":null},"away":
 {"id":"90","name":"Deportivo","score":null},"venue":"Balaidos","city":"Vigo"},
@@ -1323,7 +1323,7 @@
 {"id":"93","name":"Athletic Club","score":null},"venue":"Ramón Sánchez Pizjuán Stadium","city":"Sevilla"},
 {"id":"401882707","comp":"esp.1","start":"2027-01-31T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"102","name":"Villarreal","score":null},"away":
-{"id":"87","name":"Racing Santander","score":null},"venue":"Estadio de la Cerámica","city":"Villarreal"}]},"esp.1|202705":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"87","name":"Racing Santander","score":null},"venue":"Estadio de la Cerámica","city":"Villarreal"}]},"esp.1|202705":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882596","comp":"esp.1","start":"2027-05-02T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"1068","name":"Atlético Madrid","score":null},"away":
 {"id":"96","name":"Alavés","score":null},"venue":"Riyadh Air Metropolitano","city":"Madrid"},
@@ -1473,7 +1473,7 @@
 {"id":"90","name":"Deportivo","score":null},"venue":"Santiago Bernabéu","city":"Madrid"},
 {"id":"401882547","comp":"esp.1","start":"2027-05-30T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"89","name":"Real Sociedad","score":null},"away":
-{"id":"102","name":"Villarreal","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"esp.1|202704":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"102","name":"Villarreal","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"esp.1|202704":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401882636","comp":"esp.1","start":"2027-04-04T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"93","name":"Athletic Club","score":null},"away":
 {"id":"87","name":"Racing Santander","score":null},"venue":"San Mamés","city":"Bilbao"},
@@ -1743,7 +1743,7 @@
 {"id":"366","name":"Sunderland","score":3},"venue":"Etihad Stadium","city":"Manchester"},
 {"id":"401878777","comp":"eng.1","start":"2026-09-20T15:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"370","name":"Fulham","score":1},"away":
-{"id":"360","name":"Manchester United","score":1},"venue":"Craven Cottage","city":"London"}]},"eng.1|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"360","name":"Manchester United","score":1},"venue":"Craven Cottage","city":"London"}]},"eng.1|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401879246","comp":"eng.1","start":"2026-11-01T16:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"364","name":"Liverpool","score":0},"away":
 {"id":"359","name":"Arsenal","score":1},"venue":"Anfield","city":"Liverpool"},
@@ -1837,9 +1837,9 @@
 {"id":"401879224","comp":"eng.1","start":"2026-11-29T14:05:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"366","name":"Sunderland","score":0},"away":
 {"id":"367","name":"Tottenham Hotspur","score":2},"venue":"Stadium of Light","city":"Sunderland"},
-{"id":"401878753","comp":"eng.1","start":"2026-11-29T16:30:00.000Z","tbd":false,"state":"in","status":"STATUS_HALFTIME","home":
-{"id":"359","name":"Arsenal","score":1},"away":
-{"id":"382","name":"Manchester City","score":1},"venue":"Emirates Stadium","city":"London"}]},"eng.1|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"401878753","comp":"eng.1","start":"2026-11-29T16:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
+{"id":"359","name":"Arsenal","score":2},"away":
+{"id":"382","name":"Manchester City","score":2},"venue":"Emirates Stadium","city":"London"}]},"eng.1|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401879221","comp":"eng.1","start":"2026-12-01T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"388","name":"Coventry City","score":null},"away":
 {"id":"373","name":"Ipswich Town","score":null},"venue":"Coventry Building Society Arena","city":"Coventry"},
@@ -2133,7 +2133,7 @@
 {"id":"384","name":"Crystal Palace","score":0},"venue":"Tottenham Hotspur Stadium","city":"London"},
 {"id":"401879250","comp":"eng.1","start":"2026-10-31T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"362","name":"Aston Villa","score":1},"away":
-{"id":"370","name":"Fulham","score":1},"venue":"Villa Park","city":"Birmingham"}]},"eng.1|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"370","name":"Fulham","score":1},"venue":"Villa Park","city":"Birmingham"}]},"eng.1|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401879182","comp":"eng.1","start":"2027-01-01T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"357","name":"Leeds United","score":null},"away":
 {"id":"368","name":"Everton","score":null},"venue":"Elland Road","city":"Leeds"},
@@ -2280,7 +2280,7 @@
 {"id":"366","name":"Sunderland","score":null},"venue":"Tottenham Hotspur Stadium","city":"London"},
 {"id":"401879154","comp":"eng.1","start":"2027-01-31T16:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"382","name":"Manchester City","score":null},"away":
-{"id":"359","name":"Arsenal","score":null},"venue":"Etihad Stadium","city":"Manchester"}]},"eng.1|202702":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"359","name":"Arsenal","score":null},"venue":"Etihad Stadium","city":"Manchester"}]},"eng.1|202702":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401878715","comp":"eng.1","start":"2027-02-01T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"337","name":"Brentford","score":null},"away":
 {"id":"360","name":"Manchester United","score":null},"venue":"Gtech Community Stadium","city":"Brentford"},
@@ -2403,7 +2403,7 @@
 {"id":"337","name":"Brentford","score":null},"venue":"St. James' Park","city":"Newcastle-upon-Tyne"},
 {"id":"401879129","comp":"eng.1","start":"2027-02-27T15:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"367","name":"Tottenham Hotspur","score":null},"away":
-{"id":"364","name":"Liverpool","score":null},"venue":"Tottenham Hotspur Stadium","city":"London"}]},"eng.1|202703":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"364","name":"Liverpool","score":null},"venue":"Tottenham Hotspur Stadium","city":"London"}]},"eng.1|202703":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401879128","comp":"eng.1","start":"2027-03-03T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"349","name":"AFC Bournemouth","score":null},"away":
 {"id":"367","name":"Tottenham Hotspur","score":null},"venue":"Vitality Stadium","city":"Bournemouth"},
@@ -2493,7 +2493,7 @@
 {"id":"357","name":"Leeds United","score":null},"venue":"St. James' Park","city":"Newcastle-upon-Tyne"},
 {"id":"401878689","comp":"eng.1","start":"2027-03-20T15:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"393","name":"Nottingham Forest","score":null},"away":
-{"id":"362","name":"Aston Villa","score":null},"venue":"The City Ground","city":"Nottingham"}]},"eng.1|202704":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"362","name":"Aston Villa","score":null},"venue":"The City Ground","city":"Nottingham"}]},"eng.1|202704":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401879106","comp":"eng.1","start":"2027-04-10T14:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"349","name":"AFC Bournemouth","score":null},"away":
 {"id":"382","name":"Manchester City","score":null},"venue":"Vitality Stadium","city":"Bournemouth"},
@@ -2583,7 +2583,7 @@
 {"id":"366","name":"Sunderland","score":null},"venue":"The City Ground","city":"Nottingham"},
 {"id":"401878677","comp":"eng.1","start":"2027-04-24T14:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"367","name":"Tottenham Hotspur","score":null},"away":
-{"id":"306","name":"Hull City","score":null},"venue":"Tottenham Hotspur Stadium","city":"London"}]},"eng.1|202705":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"306","name":"Hull City","score":null},"venue":"Tottenham Hotspur Stadium","city":"London"}]},"eng.1|202705":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401878676","comp":"eng.1","start":"2027-05-01T14:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"359","name":"Arsenal","score":null},"away":
 {"id":"367","name":"Tottenham Hotspur","score":null},"venue":"Emirates Stadium","city":"London"},
@@ -2733,7 +2733,7 @@
 {"id":"370","name":"Fulham","score":null},"venue":"Old Trafford","city":"Manchester"},
 {"id":"401878658","comp":"eng.1","start":"2027-05-30T15:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"366","name":"Sunderland","score":null},"away":
-{"id":"382","name":"Manchester City","score":null},"venue":"Stadium of Light","city":"Sunderland"}]},"por.1|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"382","name":"Manchester City","score":null},"venue":"Stadium of Light","city":"Sunderland"}]},"por.1|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885410","comp":"por.1","start":"2026-11-01T15:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"15784","name":"Arouca","score":1},"away":
 {"id":"3472","name":"C.D. Nacional","score":0},"venue":"Estádio Municipal de Arouca","city":"Arouca"},
@@ -2791,12 +2791,12 @@
 {"id":"401885385","comp":"por.1","start":"2026-11-28T20:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"5309","name":"Vitória de Guimaraes","score":1},"away":
 {"id":"21610","name":"Estrela","score":1},"venue":"Estádio D. Afonso Henriques","city":"Guimarães"},
-{"id":"401885390","comp":"por.1","start":"2026-11-29T18:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"3699","name":"Gil Vicente","score":null},"away":
-{"id":"12216","name":"Estoril","score":null},"venue":"Estádio Cidade de Barcelos","city":"Barcelos"},
-{"id":"401885387","comp":"por.1","start":"2026-11-29T20:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
-{"id":"437","name":"FC Porto","score":null},"away":
-{"id":"2250","name":"Sporting CP","score":null},"venue":"Estádio do Dragão","city":"Porto"},
+{"id":"401885390","comp":"por.1","start":"2026-11-29T18:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
+{"id":"3699","name":"Gil Vicente","score":4},"away":
+{"id":"12216","name":"Estoril","score":1},"venue":"Estádio Cidade de Barcelos","city":"Barcelos"},
+{"id":"401885387","comp":"por.1","start":"2026-11-29T20:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
+{"id":"437","name":"FC Porto","score":2},"away":
+{"id":"2250","name":"Sporting CP","score":0},"venue":"Estádio do Dragão","city":"Porto"},
 {"id":"401885386","comp":"por.1","start":"2026-11-30T20:15:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"1929","name":"Benfica","score":null},"away":
 {"id":"12698","name":"FC Famalicao","score":null},"venue":"Estádio da Luz","city":"Lisbon"},
@@ -2955,7 +2955,7 @@
 {"id":"2994","name":"Braga","score":0},"venue":"Estádio de São Miguel","city":"Ponta Delgada"},
 {"id":"401885433","comp":"por.1","start":"2026-09-20T19:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"437","name":"FC Porto","score":3},"away":
-{"id":"1929","name":"Benfica","score":1},"venue":"Estádio do Dragão","city":"Porto"}]},"por.1|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"1929","name":"Benfica","score":1},"venue":"Estádio do Dragão","city":"Porto"}]},"por.1|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885376","comp":"por.1","start":"2026-12-04T20:15:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"2250","name":"Sporting CP","score":null},"away":
 {"id":"552","name":"Maritimo","score":null},"venue":"Estádio José Alvalade","city":"Lisbon"},
@@ -3156,7 +3156,7 @@
 {"id":"12216","name":"Estoril","score":1},"venue":"Estádio da Luz","city":"Lisbon"},
 {"id":"401885462","comp":"por.1","start":"2026-08-31T19:15:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"2994","name":"Braga","score":1},"away":
-{"id":"5309","name":"Vitória de Guimaraes","score":0},"venue":"Estádio Municipal de Braga","city":"Braga"}]},"por.1|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"5309","name":"Vitória de Guimaraes","score":0},"venue":"Estádio Municipal de Braga","city":"Braga"}]},"por.1|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885340","comp":"por.1","start":"2027-01-02T20:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"2250","name":"Sporting CP","score":null},"away":
 {"id":"12215","name":"Santa Clara","score":null},"venue":"Estádio José Alvalade","city":"Lisbon"},
@@ -3273,7 +3273,7 @@
 {"id":"12215","name":"Santa Clara","score":null},"venue":"Estádio Municipal 22 de Junho","city":"Vila Nova de Famalicão"},
 {"id":"401885320","comp":"por.1","start":"2027-01-31T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"3822","name":"Rio Ave","score":null},"away":
-{"id":"12216","name":"Estoril","score":null},"venue":"Estádio do Rio Ave","city":"Vila do Conde"}]},"por.1|202705":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"12216","name":"Estoril","score":null},"venue":"Estádio do Rio Ave","city":"Vila do Conde"}]},"por.1|202705":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401884843","comp":"por.1","start":"2027-05-02T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"21607","name":"Académico de Viseu","score":null},"away":
 {"id":"2994","name":"Braga","score":null},"venue":"Estádio do Fontelo","city":"Viseu"},
@@ -3354,7 +3354,7 @@
 {"id":"2250","name":"Sporting CP","score":null},"venue":"Estádio de São Miguel","city":"Ponta Delgada"},
 {"id":"401884823","comp":"por.1","start":"2027-05-16T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"5309","name":"Vitória de Guimaraes","score":null},"away":
-{"id":"12698","name":"FC Famalicao","score":null},"venue":"Estádio D. Afonso Henriques","city":"Guimarães"}]},"por.1|202702":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"12698","name":"FC Famalicao","score":null},"venue":"Estádio D. Afonso Henriques","city":"Guimarães"}]},"por.1|202702":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885304","comp":"por.1","start":"2027-02-07T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"12216","name":"Estoril","score":null},"away":
 {"id":"1929","name":"Benfica","score":null},"venue":"Estádio António Coimbra da Mota","city":"Estoril"},
@@ -3462,7 +3462,7 @@
 {"id":"5309","name":"Vitória de Guimaraes","score":null},"venue":"Estádio Comendador Joaquim de Almeida Freitas","city":"Moreira de Conegos"},
 {"id":"401885285","comp":"por.1","start":"2027-02-28T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"3822","name":"Rio Ave","score":null},"away":
-{"id":"21613","name":"Alverca","score":null},"venue":"Estádio do Rio Ave","city":"Vila do Conde"}]},"por.1|202703":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"21613","name":"Alverca","score":null},"venue":"Estádio do Rio Ave","city":"Vila do Conde"}]},"por.1|202703":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885272","comp":"por.1","start":"2027-03-07T20:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"21613","name":"Alverca","score":null},"away":
 {"id":"12698","name":"FC Famalicao","score":null},"venue":"Complexo Desportivo FC Alverca","city":"Alverca do Ribatejo"},
@@ -3699,7 +3699,7 @@
 {"id":"463","name":"North Macedonia","score":0},"venue":"Stadion Stozice","city":"Ljubljana","group":"B1"},
 {"id":"401861084","comp":"uefa.nations","start":"2026-09-29T18:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"164","name":"Spain","score":4},"away":
-{"id":"477","name":"Croatia","score":1},"venue":"Ramón Sánchez Pizjuán Stadium","city":"Sevilla","group":"A3"}]},"por.1|202704":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"477","name":"Croatia","score":1},"venue":"Ramón Sánchez Pizjuán Stadium","city":"Sevilla","group":"A3"}]},"por.1|202704":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401885245","comp":"por.1","start":"2027-04-04T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"21607","name":"Académico de Viseu","score":null},"away":
 {"id":"3472","name":"C.D. Nacional","score":null},"venue":"Estádio do Fontelo","city":"Viseu"},
@@ -3807,7 +3807,7 @@
 {"id":"12216","name":"Estoril","score":null},"venue":"Estádio de São Miguel","city":"Ponta Delgada"},
 {"id":"401884852","comp":"por.1","start":"2027-04-25T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"2250","name":"Sporting CP","score":null},"away":
-{"id":"3699","name":"Gil Vicente","score":null},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.nations|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"3699","name":"Gil Vicente","score":null},"venue":"Estádio José Alvalade","city":"Lisbon"}]},"uefa.nations|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401861146","comp":"uefa.nations","start":"2026-11-12T17:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"579","name":"Armenia","score":1},"away":
 {"id":"445","name":"Cyprus","score":1},"venue":"Vazgen Sargsyan Republican Stadium","city":"Yerevan","group":"C2"},
@@ -3963,7 +3963,7 @@
 {"id":"584","name":"Georgia","score":0},"venue":"Košická futbalová aréna (KFA)","city":"Kosice","group":"B2"},
 {"id":"401861189","comp":"uefa.nations","start":"2026-11-17T19:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"578","name":"Wales","score":2},"away":
-{"id":"482","name":"Portugal","score":3},"venue":"Cardiff City Stadium","city":"Cardiff","group":"A4"}]},"uefa.nations|202703":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"482","name":"Portugal","score":3},"venue":"Cardiff City Stadium","city":"Cardiff","group":"A4"}]},"uefa.nations|202703":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401936083","comp":"uefa.nations","start":"2027-03-25T17:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"445","name":"Cyprus","score":null},"away":
 {"id":"463","name":"North Macedonia","score":null},"venue":"","city":""},
@@ -4245,7 +4245,7 @@
 {"id":"349","name":"AFC Bournemouth","score":2},"venue":"Reale Arena","city":"San Sebastian"},
 {"id":"401915580","comp":"uefa.europa","start":"2026-09-17T19:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"11706","name":"Viktoria Plzen","score":0},"away":
-{"id":"5807","name":"Union St.-Gilloise","score":3},"venue":"Doosan Arena","city":"Plzen"}]},"uefa.europa|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"5807","name":"Union St.-Gilloise","score":3},"venue":"Doosan Arena","city":"Plzen"}]},"uefa.europa|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915551","comp":"uefa.europa","start":"2026-11-04T15:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"169","name":"Stade Rennais","score":0},"away":
 {"id":"435","name":"Olympiacos","score":0},"venue":"Roazhon Park","city":"Rennes"},
@@ -4461,7 +4461,7 @@
 {"id":"167","name":"Lyon","score":0},"venue":"PreZero Arena","city":"Sinsheim"},
 {"id":"401915539","comp":"uefa.europa","start":"2026-10-22T19:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"11706","name":"Viktoria Plzen","score":1},"away":
-{"id":"490","name":"Levski Sofia","score":2},"venue":"Doosan Arena","city":"Plzen"}]},"uefa.europa|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"490","name":"Levski Sofia","score":2},"venue":"Doosan Arena","city":"Plzen"}]},"uefa.europa|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915511","comp":"uefa.europa","start":"2026-12-10T17:45:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"441","name":"Anderlecht","score":null},"away":
 {"id":"7911","name":"TSG Hoffenheim","score":null},"venue":"Lotto Park","city":"Brussels"},
@@ -4515,7 +4515,7 @@
 {"id":"433","name":"Sparta Prague","score":null},"venue":"Red Bull Arena Salzburg","city":"Salzburg"},
 {"id":"401915490","comp":"uefa.europa","start":"2026-12-10T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"89","name":"Real Sociedad","score":null},"away":
-{"id":"21615","name":"Torreense","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"uefa.europa|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"21615","name":"Torreense","score":null},"venue":"Reale Arena","city":"San Sebastian"}]},"uefa.europa|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401915483","comp":"uefa.europa","start":"2027-01-21T17:45:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"20024","name":"Ararat-Armenia","score":null},"away":
 {"id":"3362","name":"NK Celje","score":null},"venue":"Vazgen Sargsyan Republican Stadium","city":"Yerevan"},
@@ -4806,7 +4806,7 @@
 {"id":"243","name":"Sevilla","score":3},"venue":"Virgen del Val","city":"Alcalá de Henares"},
 {"id":"401928548","comp":"esp.copa_del_rey","start":"2026-10-29T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"3835","name":"Xerez","score":1},"away":
-{"id":"3842","name":"Cádiz","score":3},"venue":"Estadio Municipal de Chapín","city":"Jerez De La Frontera"}]},"esp.copa_del_rey|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"3842","name":"Cádiz","score":3},"venue":"Estadio Municipal de Chapín","city":"Jerez De La Frontera"}]},"esp.copa_del_rey|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401928514","comp":"esp.copa_del_rey","start":"2026-11-10T18:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"20776","name":"Anaitasuna","score":1},"away":
 {"id":"96","name":"Alavés","score":6},"venue":"Txerloia","city":"Azkoitia"},
@@ -4854,7 +4854,7 @@
 {"id":"5419","name":"FC Cartagena","score":2},"venue":"Estadio Municipal Ángel Celdrán","city":"Murcia"},
 {"id":"401928500","comp":"esp.copa_del_rey","start":"2026-11-18T19:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL_PEN","home":
 {"id":"131470","name":"Reus FC Reddis","score":1},"away":
-{"id":"5421","name":"Barakaldo","score":1},"venue":"Camp Nou Municipal","city":"Reus","pens":[4,3]}]},"esp.copa_del_rey|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"5421","name":"Barakaldo","score":1},"venue":"Camp Nou Municipal","city":"Reus","pens":[4,3]}]},"esp.copa_del_rey|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401936411","comp":"esp.copa_del_rey","start":"2026-12-01T18:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"9449","name":"Antequera CF","score":null},"away":
 {"id":"1538","name":"Levante","score":null},"venue":"Estadio El Maulí","city":"Antequera"},
@@ -4938,13 +4938,13 @@
 {"id":"94","name":"Valencia","score":null},"venue":"Nuevo Estadio Municipal de La Victoria","city":"Jaén"},
 {"id":"401936419","comp":"esp.copa_del_rey","start":"2026-12-03T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"91","name":"Real Zaragoza","score":null},"away":
-{"id":"12597","name":"Burgos","score":null},"venue":"Ibercaja Estadio","city":"Zaragoza"}]},"esp.super_cup|202702":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"12597","name":"Burgos","score":null},"venue":"Ibercaja Estadio","city":"Zaragoza"}]},"esp.super_cup|202702":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401892163","comp":"esp.super_cup","start":"2027-02-02T19:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"83","name":"Barcelona","score":null},"away":
 {"id":"1068","name":"Atlético Madrid","score":null},"venue":"Şükrü Saracoğlu Stadium","city":"Istanbul"},
 {"id":"401892164","comp":"esp.super_cup","start":"2027-02-03T19:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"89","name":"Real Sociedad","score":null},"away":
-{"id":"86","name":"Real Madrid","score":null},"venue":"Vodafone Park","city":"Istanbul"}]},"eng.fa|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"86","name":"Real Madrid","score":null},"venue":"Vodafone Park","city":"Istanbul"}]},"eng.fa|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401931085","comp":"eng.fa","start":"2026-11-06T19:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"308","name":"Bristol Rovers","score":2},"away":
 {"id":"351","name":"Cambridge United","score":0},"venue":"Memorial Stadium","city":"Bristol"},
@@ -5064,7 +5064,7 @@
 {"id":"399","name":"Sheffield Wednesday","score":1},"venue":"Boundary Park","city":"Oldham"},
 {"id":"401931098","comp":"eng.fa","start":"2026-11-09T19:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL_AET","home":
 {"id":"132948","name":"Plymouth Parkway","score":2},"away":
-{"id":"132350","name":"Berkhamsted","score":1},"venue":"Manadon Sports Hub","city":"Plymouth"}]},"eng.fa|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"132350","name":"Berkhamsted","score":1},"venue":"Manadon Sports Hub","city":"Plymouth"}]},"eng.fa|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401933793","comp":"eng.fa","start":"2026-12-04T19:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"133370","name":"Wimborne Town","score":null},"away":
 {"id":"387","name":"Bradford City","score":null},"venue":"The Wyatt Homes Stadium","city":"Somerset"},
@@ -5376,7 +5376,7 @@
 {"id":"363","name":"Chelsea","score":1},"venue":"Anfield","city":"Liverpool","pens":[6,5]},
 {"id":"401921844","comp":"eng.league_cup","start":"2026-10-29T19:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"368","name":"Everton","score":3},"away":
-{"id":"361","name":"Newcastle United","score":1},"venue":"Hill Dickinson Stadium","city":"Liverpool"}]},"eng.league_cup|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"361","name":"Newcastle United","score":1},"venue":"Hill Dickinson Stadium","city":"Liverpool"}]},"eng.league_cup|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401932185","comp":"eng.league_cup","start":"2026-12-15T20:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"382","name":"Manchester City","score":null},"away":
 {"id":"387","name":"Bradford City","score":null},"venue":"Etihad Stadium","city":"Manchester"},
@@ -5652,13 +5652,13 @@
 {"id":"132846","name":"FC Maia Lidador","score":0},"venue":"Estádio Municipal do Marco de Canaveses","city":"Porto"},
 {"id":"401915749","comp":"por.taca.portugal","start":"2026-09-27T14:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"21601","name":"Camacha","score":0},"away":
-{"id":"132854","name":"Florgrade","score":1},"venue":"Complexo Desportivo da Camacha","city":"Camacha"}]},"por.taca.portugal|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"132854","name":"Florgrade","score":1},"venue":"Complexo Desportivo da Camacha","city":"Camacha"}]},"por.taca.portugal|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401931835","comp":"por.taca.portugal","start":"2027-01-03T15:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"20740","name":"SC Farense","score":null},"away":
 {"id":"3698","name":"Académica de Coimbra","score":null},"venue":"Estádio de São Luís","city":"Faro"},
 {"id":"401931827","comp":"por.taca.portugal","start":"2027-01-03T18:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"3699","name":"Gil Vicente","score":null},"away":
-{"id":"2994","name":"Braga","score":null},"venue":"Estádio Cidade de Barcelos","city":"Barcelos"}]},"por.taca.portugal|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"2994","name":"Braga","score":null},"venue":"Estádio Cidade de Barcelos","city":"Barcelos"}]},"por.taca.portugal|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401931821","comp":"por.taca.portugal","start":"2026-11-20T20:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FINAL_PEN","home":
 {"id":"437","name":"FC Porto","score":1},"away":
 {"id":"21606","name":"Paredes","score":1},"venue":"Estádio do Dragão","city":"Porto","pens":[3,1]},
@@ -5706,7 +5706,7 @@
 {"id":"21624","name":"Leca","score":2},"venue":"Estádio Dr. Magalhaes Pessoa","city":"Leiria"},
 {"id":"401931822","comp":"por.taca.portugal","start":"2026-11-22T20:45:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"21615","name":"Torreense","score":1},"away":
-{"id":"1929","name":"Benfica","score":3},"venue":"Estádio do Jamor","city":"Oeiras"}]},"por.taca.portugal|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"1929","name":"Benfica","score":3},"venue":"Estádio do Jamor","city":"Oeiras"}]},"por.taca.portugal|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401931836","comp":"por.taca.portugal","start":"2026-12-16T14:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"21700","name":"Vianense","score":null},"away":
 {"id":"21622","name":"Mafra","score":null},"venue":"Estádio Dr. José de Matos","city":"Viana do Castelo"},
@@ -5937,7 +5937,7 @@
 {"id":"204","name":"Bolivia","score":0},"venue":"Mario Alberto Kempes","city":"Córdoba"},
 {"id":"401924629","comp":"fifa.friendly","start":"2026-10-01T02:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"4884","name":"Cook Islands","score":0},"away":
-{"id":"4863","name":"Tahiti","score":0},"venue":"Cook Islands Football Association Academy","city":"Matavera"}]},"fifa.friendly|202612":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"4863","name":"Tahiti","score":0},"venue":"Cook Islands Football Association Academy","city":"Matavera"}]},"fifa.friendly|202612":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401930339","comp":"fifa.friendly","start":"2026-12-05T17:30:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"448","name":"England","score":null},"away":
 {"id":"457","name":"Ukraine","score":null},"venue":"Wembley Stadium","city":"London"},
@@ -5949,7 +5949,7 @@
 {"id":"1038","name":"Jamaica","score":null},"venue":"Chase Stadium","city":"Fort Lauderdale, Florida"},
 {"id":"401931475","comp":"fifa.friendly","start":"2026-12-27T15:00:00.000Z","tbd":false,"state":"post","status":"STATUS_CANCELED","home":
 {"id":"655","name":"Saudi Arabia","score":null},"away":
-{"id":"4398","name":"Qatar","score":null},"venue":"","city":""}]},"fifa.friendly|202701":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"4398","name":"Qatar","score":null},"venue":"","city":""}]},"fifa.friendly|202701":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401931515","comp":"fifa.friendly","start":"2027-01-02T15:00:00.000Z","tbd":false,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"655","name":"Saudi Arabia","score":null},"away":
 {"id":"2917","name":"Jordan","score":null},"venue":"","city":""}]},"fifa.friendly|202610":{"updatedAt":"2026-11-29T01:33:10.784Z","matches":[
@@ -6057,7 +6057,7 @@
 {"id":"206","name":"Canada","score":0},"venue":"Allianz Field","city":"Saint Paul, Minnesota"},
 {"id":"401903298","comp":"fifa.friendly","start":"2026-10-07T02:30:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"203","name":"Mexico","score":0},"away":
-{"id":"207","name":"Chile","score":2},"venue":"Los Angeles Memorial Coliseum","city":"Los Angeles, California"}]},"fifa.friendly|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"207","name":"Chile","score":2},"venue":"Los Angeles Memorial Coliseum","city":"Los Angeles, California"}]},"fifa.friendly|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401930244","comp":"fifa.friendly","start":"2026-11-11T12:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"7349","name":"Vietnam","score":2},"away":
 {"id":"14561","name":"Chinese Taipei","score":0},"venue":"Thien Truong Stadium","city":"Nam Dinh"},
@@ -6330,7 +6330,7 @@
 {"id":"4789","name":"Ivory Coast","score":2},"venue":"Felix Houphouet-Boigny","city":"Abidjan","group":"C"},
 {"id":"401919991","comp":"caf.nations_qual","start":"2026-09-30T16:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"5774","name":"Eritrea","score":0},"away":
-{"id":"467","name":"South Africa","score":5},"venue":"Al Salam Stadium","city":"Cairo","group":"D"}]},"caf.nations_qual|202611":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"467","name":"South Africa","score":5},"venue":"Al Salam Stadium","city":"Cairo","group":"D"}]},"caf.nations_qual|202611":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401927214","comp":"caf.nations_qual","start":"2026-11-12T15:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"4469","name":"Ghana","score":2},"away":
 {"id":"5776","name":"Somalia","score":0},"venue":"","city":"","group":"C"},
@@ -6474,7 +6474,7 @@
 {"id":"2849","name":"Mali","score":2},"venue":"Stade Amahoro","city":"Kigali","group":"K"},
 {"id":"401927180","comp":"caf.nations_qual","start":"2026-11-17T20:00:00.000Z","tbd":false,"state":"post","status":"STATUS_FULL_TIME","home":
 {"id":"8937","name":"Niger","score":0},"away":
-{"id":"2869","name":"Morocco","score":1},"venue":"Stade Prince Moulay Abdallah","city":"Rabat","group":"A"}]},"caf.nations_qual|202703":{"updatedAt":"2026-11-29T17:34:15.657Z","matches":[
+{"id":"2869","name":"Morocco","score":1},"venue":"Stade Prince Moulay Abdallah","city":"Rabat","group":"A"}]},"caf.nations_qual|202703":{"updatedAt":"2026-11-30T15:02:34.968Z","matches":[
 {"id":"401927164","comp":"caf.nations_qual","start":"2027-03-24T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"653","name":"Angola","score":null},"away":
 {"id":"2620","name":"Egypt","score":null},"venue":"","city":"","group":"B"},
@@ -6618,4 +6618,4 @@
 {"id":"5533","name":"Madagascar","score":null},"venue":"","city":"","group":"L"},
 {"id":"401927116","comp":"caf.nations_qual","start":"2027-03-28T18:00:00.000Z","tbd":true,"state":"pre","status":"STATUS_SCHEDULED","home":
 {"id":"4356","name":"Togo","score":null},"away":
-{"id":"4277","name":"Zambia","score":null},"venue":"","city":"","group":"I"}]}},"sources":{"uefa.champions":"2026-11-29T17:34:15.657Z","esp.1":"2026-11-29T17:34:15.657Z","eng.1":"2026-11-29T17:34:15.657Z","por.1":"2026-11-29T17:34:15.657Z","uefa.nations":"2026-11-29T17:34:15.657Z","uefa.europa":"2026-11-29T17:34:15.657Z","uefa.super_cup":"2026-11-29T17:34:15.657Z","esp.copa_del_rey":"2026-11-29T17:34:15.657Z","esp.super_cup":"2026-11-29T17:34:15.657Z","eng.fa":"2026-11-29T17:34:15.657Z","eng.league_cup":"2026-11-29T17:34:15.657Z","eng.charity":"2026-11-29T17:34:15.657Z","por.taca.portugal":"2026-11-29T17:34:15.657Z","fifa.friendly":"2026-11-29T17:34:15.657Z","caf.nations_qual":"2026-11-29T17:34:15.657Z","uefa.euroq":"2026-11-29T17:34:15.657Z","fifa.worldq.uefa":"2026-11-29T17:34:15.657Z","fifa.worldq.caf":"2026-11-29T17:34:15.657Z","f1":"2026-11-29T01:35:00.944Z"},"standings":{"uefa.champions":{"updatedAt":"2026-11-29T17:34:15.657Z","groups":[{"name":"League Phase","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"86","cells":[1,"Real Madrid",5,5,0,0,"18:8","+10",15]},{"teamId":"160","cells":[2,"Paris Saint-Germain",5,4,1,0,"22:7","+15",13]},{"teamId":"2572","cells":[3,"Como",5,4,0,1,"20:6","+14",12]},{"teamId":"83","cells":[4,"Barcelona",5,4,0,1,"18:7","+11",12]},{"teamId":"364","cells":[5,"Liverpool",5,4,0,1,"17:10","+7",12]},{"teamId":"244","cells":[6,"Real Betis",5,4,0,1,"10:6","+4",12]},{"teamId":"359","cells":[7,"Arsenal",5,3,2,0,"9:4","+5",11]},{"teamId":"382","cells":[8,"Manchester City",5,3,1,1,"14:9","+5",10]},{"teamId":"2250","cells":[9,"Sporting CP",5,3,1,1,"10:6","+4",10]},{"teamId":"124","cells":[10,"Borussia Dortmund",5,3,1,1,"8:6","+2",10]},{"teamId":"362","cells":[11,"Aston Villa",5,3,0,2,"12:7","+5",9]},{"teamId":"110","cells":[12,"Internazionale",5,3,0,2,"10:6","+4",9]},{"teamId":"570","cells":[13,"Club Brugge",5,3,0,2,"11:10","+1",9]},{"teamId":"432","cells":[14,"Galatasaray",5,3,0,2,"9:9","0",9]},{"teamId":"132","cells":[15,"Bayern Munich",5,2,2,1,"13:7","+6",8]},{"teamId":"436","cells":[16,"Fenerbahce",5,2,2,1,"7:11","-4",8]},{"teamId":"134","cells":[17,"VfB Stuttgart",5,2,1,2,"7:6","+1",7]},{"teamId":"1068","cells":[18,"Atlético Madrid",5,2,1,2,"6:5","+1",7]},{"teamId":"360","cells":[19,"Manchester United",5,2,1,2,"10:10","0",7]},{"teamId":"2980","cells":[20,"Bodo/Glimt",5,2,1,2,"5:9","-4",7]},{"teamId":"4411","cells":[21,"LASK Linz",5,2,0,3,"10:10","0",6]},{"teamId":"437","cells":[22,"FC Porto",5,2,0,3,"7:7","0",6]},{"teamId":"11420","cells":[23,"RB Leipzig",5,2,0,3,"8:12","-4",6]},{"teamId":"102","cells":[24,"Villarreal",5,2,0,3,"9:14","-5",6]},{"teamId":"104","cells":[25,"AS Roma",5,1,2,2,"12:10","+2",5]},{"teamId":"493","cells":[26,"Shakhtar Donetsk",5,1,1,3,"4:5","-1",4]},{"teamId":"510","cells":[27,"Viking FK",5,1,1,3,"9:12","-3",4]},{"teamId":"114","cells":[28,"Napoli",5,1,1,3,"8:13","-5",4]},{"teamId":"166","cells":[29,"Lille",5,1,1,3,"6:11","-5",4]},{"teamId":"148","cells":[30,"PSV Eindhoven",5,1,1,3,"4:9","-5",4]},{"teamId":"887","cells":[31,"AEK Athens",5,1,0,4,"5:12","-7",3]},{"teamId":"142","cells":[32,"Feyenoord Rotterdam",5,1,0,4,"4:12","-8",3]},{"teamId":"21922","cells":[33,"Sabah FK",5,1,0,4,"5:14","-9",3]},{"teamId":"175","cells":[34,"Lens",5,1,0,4,"5:19","-14",3]},{"teamId":"494","cells":[35,"Slavia Prague",5,0,1,4,"5:10","-5",1]},{"teamId":"521","cells":[36,"Slovan Bratislava",5,0,0,5,"1:19","-18",0]}]}]},"esp.1":{"updatedAt":"2026-11-29T17:34:15.657Z","groups":[{"name":"2026-27 LALIGA","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"83","cells":[1,"Barcelona",14,13,0,1,"56:16","+40",39]},{"teamId":"1068","cells":[2,"Atlético Madrid",14,11,1,2,"29:12","+17",34]},{"teamId":"86","cells":[3,"Real Madrid",14,11,0,3,"34:13","+21",33]},{"teamId":"244","cells":[4,"Real Betis",14,8,3,3,"21:17","+4",27]},{"teamId":"89","cells":[5,"Real Sociedad",13,7,1,5,"23:23","0",22]},{"teamId":"87","cells":[6,"Racing Santander",14,6,2,6,"23:33","-10",20]},{"teamId":"93","cells":[7,"Athletic Club",13,5,4,4,"19:15","+4",19]},{"teamId":"96","cells":[8,"Alavés",14,5,4,5,"20:19","+1",19]},{"teamId":"243","cells":[9,"Sevilla",13,5,4,4,"18:20","-2",19]},{"teamId":"97","cells":[10,"Osasuna",14,4,4,6,"14:24","-10",16]},{"teamId":"102","cells":[11,"Villarreal",13,4,3,6,"19:18","+1",15]},{"teamId":"88","cells":[12,"Espanyol",13,4,3,6,"14:14","0",15]},{"teamId":"90","cells":[13,"Deportivo",14,3,6,5,"17:22","-5",15]},{"teamId":"101","cells":[14,"Rayo Vallecano",13,4,3,6,"16:22","-6",15]},{"teamId":"85","cells":[15,"Celta Vigo",13,2,7,4,"11:12","-1",13]},{"teamId":"94","cells":[16,"Valencia",14,3,4,7,"10:21","-11",13]},{"teamId":"1538","cells":[17,"Levante",14,2,6,6,"18:25","-7",12]},{"teamId":"2922","cells":[18,"Getafe",13,3,3,7,"8:21","-13",12]},{"teamId":"3751","cells":[19,"Elche",14,2,5,7,"17:24","-7",11]},{"teamId":"99","cells":[20,"Málaga",14,0,5,9,"12:28","-16",5]}]}]},"eng.1":{"updatedAt":"2026-11-29T17:34:15.657Z","groups":[{"name":"2026-27 English Premier League","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"359","cells":[1,"Arsenal",11,9,1,1,"17:7","+10",28]},{"teamId":"331","cells":[2,"Brighton & Hove Albion",12,7,1,4,"26:10","+16",22]},{"teamId":"382","cells":[3,"Manchester City",11,7,1,3,"22:14","+8",22]},{"teamId":"364","cells":[4,"Liverpool",12,6,4,2,"19:11","+8",22]},{"teamId":"349","cells":[5,"AFC Bournemouth",12,6,3,3,"20:15","+5",21]},{"teamId":"337","cells":[6,"Brentford",12,5,5,2,"24:11","+13",20]},{"teamId":"357","cells":[7,"Leeds United",12,5,5,2,"17:9","+8",20]},{"teamId":"367","cells":[8,"Tottenham Hotspur",12,5,3,4,"14:11","+3",18]},{"teamId":"306","cells":[9,"Hull City",12,4,5,3,"16:13","+3",17]},{"teamId":"368","cells":[10,"Everton",12,4,5,3,"13:15","-2",17]},{"teamId":"363","cells":[11,"Chelsea",12,5,1,6,"22:23","-1",16]},{"teamId":"361","cells":[12,"Newcastle United",12,4,4,4,"16:18","-2",16]},{"teamId":"362","cells":[13,"Aston Villa",12,3,6,3,"16:19","-3",15]},{"teamId":"393","cells":[14,"Nottingham Forest",12,3,3,6,"12:17","-5",12]},{"teamId":"373","cells":[15,"Ipswich Town",12,3,3,6,"17:24","-7",12]},{"teamId":"388","cells":[16,"Coventry City",12,4,0,8,"13:24","-11",12]},{"teamId":"370","cells":[17,"Fulham",12,2,5,5,"12:15","-3",11]},{"teamId":"366","cells":[18,"Sunderland",12,2,3,7,"8:19","-11",9]},{"teamId":"360","cells":[19,"Manchester United",12,1,5,6,"14:27","-13",8]},{"teamId":"384","cells":[20,"Crystal Palace",12,2,1,9,"14:30","-16",7]}]}]},"por.1":{"updatedAt":"2026-11-29T17:34:15.657Z","groups":[{"name":"2026-2027 Portuguese Liga","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"437","cells":[1,"FC Porto",11,11,0,0,"27:5","+22",33]},{"teamId":"1929","cells":[2,"Benfica",11,9,1,1,"30:10","+20",28]},{"teamId":"2250","cells":[3,"Sporting CP",11,7,3,1,"24:11","+13",24]},{"teamId":"12215","cells":[4,"Santa Clara",12,7,3,2,"18:8","+10",24]},{"teamId":"15784","cells":[5,"Arouca",12,6,3,3,"13:8","+5",21]},{"teamId":"21607","cells":[6,"Académico de Viseu",12,6,2,4,"16:15","+1",20]},{"teamId":"3699","cells":[7,"Gil Vicente",11,5,3,3,"10:8","+2",18]},{"teamId":"2994","cells":[8,"Braga",11,5,2,4,"13:11","+2",17]},{"teamId":"21613","cells":[9,"Alverca",12,4,3,5,"16:16","0",15]},{"teamId":"3696","cells":[10,"Moreirense",12,4,2,6,"13:20","-7",14]},{"teamId":"12698","cells":[11,"FC Famalicao",11,3,4,4,"15:14","+1",13]},{"teamId":"3472","cells":[12,"C.D. Nacional",12,4,1,7,"13:20","-7",13]},{"teamId":"21610","cells":[13,"Estrela",12,2,5,5,"18:23","-5",11]},{"teamId":"5309","cells":[14,"Vitória de Guimaraes",12,2,4,6,"12:13","-1",10]},{"teamId":"552","cells":[15,"Maritimo",11,2,2,7,"10:23","-13",8]},{"teamId":"21581","cells":[16,"Casa Pia",11,2,2,7,"6:20","-14",8]},{"teamId":"3822","cells":[17,"Rio Ave",12,2,2,8,"9:24","-15",8]},{"teamId":"12216","cells":[18,"Estoril",10,0,2,8,"5:19","-14",2]}]}]},"uefa.nations":{"updatedAt":"2026-11-29T17:34:15.657Z","groups":[{"name":"Group A1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"478","cells":[1,"France",6,4,1,1,"10:6","+4",13]},{"teamId":"459","cells":[2,"Belgium",6,4,0,2,"12:7","+5",12]},{"teamId":"162","cells":[3,"Italy",6,3,1,2,"12:10","+2",10]},{"teamId":"465","cells":[4,"Türkiye",6,0,0,6,"4:15","-11",0]}]},{"name":"Group A2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"481","cells":[1,"Germany",6,3,2,1,"11:3","+8",11]},{"teamId":"449","cells":[2,"Netherlands",6,3,2,1,"14:10","+4",11]},{"teamId":"455","cells":[3,"Greece",6,3,2,1,"6:10","-4",11]},{"teamId":"6757","cells":[4,"Serbia",6,0,0,6,"4:12","-8",0]}]},{"name":"Group A3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"448","cells":[1,"England",6,5,0,1,"19:6","+13",15]},{"teamId":"164","cells":[2,"Spain",6,5,0,1,"16:8","+8",15]},{"teamId":"477","cells":[3,"Croatia",6,2,0,4,"7:17","-10",6]},{"teamId":"450","cells":[4,"Czechia",6,0,0,6,"3:14","-11",0]}]},{"name":"Group A4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"482","cells":[1,"Portugal",6,5,0,1,"13:10","+3",15]},{"teamId":"464","cells":[2,"Norway",6,3,0,3,"12:11","+1",9]},{"teamId":"479","cells":[3,"Denmark",6,3,0,3,"13:11","+2",9]},{"teamId":"578","cells":[4,"Wales",6,1,0,5,"5:11","-6",3]}]},{"name":"Group B1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"475","cells":[1,"Switzerland",6,5,1,0,"15:1","+14",16]},{"teamId":"472","cells":[2,"Slovenia",6,3,2,1,"8:3","+5",11]},{"teamId":"580","cells":[3,"Scotland",6,2,1,3,"5:10","-5",7]},{"teamId":"463","cells":[4,"North Macedonia",6,0,0,6,"1:15","-14",0]}]},{"name":"Group B2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"586","cells":[1,"Northern Ireland",6,3,3,0,"6:1","+5",12]},{"teamId":"480","cells":[2,"Hungary",6,3,2,1,"6:3","+3",11]},{"teamId":"457","cells":[3,"Ukraine",6,2,1,3,"3:6","-3",7]},{"teamId":"584","cells":[4,"Georgia",6,0,2,4,"0:5","-5",2]}]},{"name":"Group B3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"474","cells":[1,"Austria",6,3,3,0,"11:6","+5",12]},{"teamId":"476","cells":[2,"Republic of Ireland",6,2,2,2,"9:5","+4",8]},{"teamId":"18272","cells":[3,"Kosovo",6,1,3,2,"3:7","-4",6]},{"teamId":"461","cells":[4,"Israel",6,0,4,2,"3:8","-5",4]}]},{"name":"Group B4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"466","cells":[1,"Sweden",6,4,2,0,"11:6","+5",14]},{"teamId":"452","cells":[2,"Bosnia-Herzegovina",6,3,2,1,"10:7","+3",11]},{"teamId":"471","cells":[3,"Poland",6,1,2,3,"9:7","+2",5]},{"teamId":"473","cells":[4,"Romania",6,1,0,5,"6:16","-10",3]}]},{"name":"Group C1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"585","cells":[1,"Albania",6,5,0,1,"12:3","+9",15]},{"teamId":"583","cells":[2,"Belarus",6,3,1,2,"7:4","+3",10]},{"teamId":"458","cells":[3,"Finland",6,3,1,2,"16:6","+10",10]},{"teamId":"588","cells":[4,"San Marino",6,0,0,6,"3:25","-22",0]}]},{"name":"Group C2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"6775","cells":[1,"Montenegro",6,5,1,0,"13:6","+7",16]},{"teamId":"445","cells":[2,"Cyprus",6,2,2,2,"7:8","-1",8]},{"teamId":"579","cells":[3,"Armenia",6,1,3,2,"5:6","-1",6]},{"teamId":"456","cells":[4,"Latvia",6,0,2,4,"3:8","-5",2]}]},{"name":"Group C3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"468","cells":[1,"Slovakia",6,3,3,0,"13:6","+7",12]},{"teamId":"447","cells":[2,"Faroe Islands",6,1,5,0,"8:7","+1",8]},{"teamId":"483","cells":[3,"Moldova",6,2,1,3,"5:10","-5",7]},{"teamId":"2619","cells":[4,"Kazakhstan",6,0,3,3,"8:11","-3",3]}]},{"name":"Group C4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"470","cells":[1,"Iceland",6,4,2,0,"15:1","+14",14]},{"teamId":"444","cells":[2,"Estonia",6,3,3,0,"5:2","+3",12]},{"teamId":"462","cells":[3,"Bulgaria",6,1,1,4,"4:12","-8",4]},{"teamId":"582","cells":[4,"Luxembourg",6,1,0,5,"2:11","-9",3]}]},{"name":"Group D1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"453","cells":[1,"Malta",4,2,2,0,"5:3","+2",8]},{"teamId":"587","cells":[2,"Andorra",4,1,1,2,"3:3","0",4]},{"teamId":"16721","cells":[3,"Gibraltar",4,0,3,1,"2:4","-2",3]}]},{"name":"Group D2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"581","cells":[1,"Azerbaijan",4,2,2,0,"3:1","+2",8]},{"teamId":"460","cells":[2,"Lithuania",4,2,1,1,"5:3","+2",7]},{"teamId":"589","cells":[3,"Liechtenstein",4,0,1,3,"1:5","-4",1]}]}]},"f1.drivers":{"updatedAt":"2026-11-29T01:35:00.944Z","groups":[{"name":"Kierowcy","cols":["#","Kierowca","Zespół","Wygrane","Pkt"],"rows":[{"cells":[1,"Andrea Kimi Antonelli","Mercedes",9,402]},{"cells":[2,"Max Verstappen","Red Bull",4,304]},{"cells":[3,"Lewis Hamilton","Ferrari",1,267]},{"cells":[4,"George Russell","Mercedes",3,264]},{"cells":[5,"Lando Norris","McLaren",3,264]},{"cells":[6,"Charles Leclerc","Ferrari",1,250]},{"cells":[7,"Oscar Piastri","McLaren",0,167]},{"cells":[8,"Isack Hadjar","Red Bull",0,122]},{"cells":[9,"Liam Lawson","Red Bull",0,89]},{"cells":[10,"Pierre Gasly","Alpine F1 Team",0,52]},{"cells":[11,"Arvid Lindblad","RB F1 Team",0,38]},{"cells":[12,"Franco Colapinto","Alpine F1 Team",0,35]},{"cells":[13,"Oliver Bearman","Haas F1 Team",0,23]},{"cells":[14,"Gabriel Bortoleto","Audi",0,14]},{"cells":[15,"Nico Hülkenberg","Audi",0,14]},{"cells":[16,"Carlos Sainz","Williams",0,11]},{"cells":[17,"Esteban Ocon","Haas F1 Team",0,7]},{"cells":[18,"Fernando Alonso","Aston Martin",0,7]},{"cells":[19,"Alexander Albon","Williams",0,5]},{"cells":[20,"Yuki Tsunoda","RB F1 Team",0,1]},{"cells":[21,"Ryo Hirakawa","Haas F1 Team",0,1]},{"cells":[22,"Lance Stroll","Aston Martin",0,0]},{"cells":[23,"Valtteri Bottas","Cadillac F1 Team",0,0]},{"cells":[24,"Sergio Pérez","Cadillac F1 Team",0,0]},{"cells":[25,"Rafael Camara","Haas F1 Team",0,0]}]}]},"f1.constructors":{"updatedAt":"2026-11-29T01:35:00.944Z","groups":[{"name":"Konstruktorzy","cols":["#","Zespół","Wygrane","Pkt"],"rows":[{"cells":[1,"Mercedes",12,666]},{"cells":[2,"Ferrari",2,517]},{"cells":[3,"Red Bull",4,440]},{"cells":[4,"McLaren",3,431]},{"cells":[5,"RB F1 Team",0,114]},{"cells":[6,"Alpine F1 Team",0,87]},{"cells":[7,"Haas F1 Team",0,31]},{"cells":[8,"Audi",0,28]},{"cells":[9,"Williams",0,16]},{"cells":[10,"Aston Martin",0,7]},{"cells":[11,"Cadillac F1 Team",0,0]}]}]}}}
+{"id":"4277","name":"Zambia","score":null},"venue":"","city":"","group":"I"}]}},"sources":{"uefa.champions":"2026-11-30T15:02:34.968Z","esp.1":"2026-11-30T15:02:34.968Z","eng.1":"2026-11-30T15:02:34.968Z","por.1":"2026-11-30T15:02:34.968Z","uefa.nations":"2026-11-30T15:02:34.968Z","uefa.europa":"2026-11-30T15:02:34.968Z","uefa.super_cup":"2026-11-30T15:02:34.968Z","esp.copa_del_rey":"2026-11-30T15:02:34.968Z","esp.super_cup":"2026-11-30T15:02:34.968Z","eng.fa":"2026-11-30T15:02:34.968Z","eng.league_cup":"2026-11-30T15:02:34.968Z","eng.charity":"2026-11-30T15:02:34.968Z","por.taca.portugal":"2026-11-30T15:02:34.968Z","fifa.friendly":"2026-11-30T15:02:34.968Z","caf.nations_qual":"2026-11-30T15:02:34.968Z","uefa.euroq":"2026-11-30T15:02:34.968Z","fifa.worldq.uefa":"2026-11-30T15:02:34.968Z","fifa.worldq.caf":"2026-11-30T15:02:34.968Z","f1":"2026-11-29T01:35:00.944Z"},"standings":{"uefa.champions":{"updatedAt":"2026-11-30T15:02:34.968Z","groups":[{"name":"League Phase","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"86","cells":[1,"Real Madrid",5,5,0,0,"18:8","+10",15]},{"teamId":"160","cells":[2,"Paris Saint-Germain",5,4,1,0,"22:7","+15",13]},{"teamId":"2572","cells":[3,"Como",5,4,0,1,"20:6","+14",12]},{"teamId":"83","cells":[4,"Barcelona",5,4,0,1,"18:7","+11",12]},{"teamId":"364","cells":[5,"Liverpool",5,4,0,1,"17:10","+7",12]},{"teamId":"244","cells":[6,"Real Betis",5,4,0,1,"10:6","+4",12]},{"teamId":"359","cells":[7,"Arsenal",5,3,2,0,"9:4","+5",11]},{"teamId":"382","cells":[8,"Manchester City",5,3,1,1,"14:9","+5",10]},{"teamId":"2250","cells":[9,"Sporting CP",5,3,1,1,"10:6","+4",10]},{"teamId":"124","cells":[10,"Borussia Dortmund",5,3,1,1,"8:6","+2",10]},{"teamId":"362","cells":[11,"Aston Villa",5,3,0,2,"12:7","+5",9]},{"teamId":"110","cells":[12,"Internazionale",5,3,0,2,"10:6","+4",9]},{"teamId":"570","cells":[13,"Club Brugge",5,3,0,2,"11:10","+1",9]},{"teamId":"432","cells":[14,"Galatasaray",5,3,0,2,"9:9","0",9]},{"teamId":"132","cells":[15,"Bayern Munich",5,2,2,1,"13:7","+6",8]},{"teamId":"436","cells":[16,"Fenerbahce",5,2,2,1,"7:11","-4",8]},{"teamId":"134","cells":[17,"VfB Stuttgart",5,2,1,2,"7:6","+1",7]},{"teamId":"1068","cells":[18,"Atlético Madrid",5,2,1,2,"6:5","+1",7]},{"teamId":"360","cells":[19,"Manchester United",5,2,1,2,"10:10","0",7]},{"teamId":"2980","cells":[20,"Bodo/Glimt",5,2,1,2,"5:9","-4",7]},{"teamId":"4411","cells":[21,"LASK Linz",5,2,0,3,"10:10","0",6]},{"teamId":"437","cells":[22,"FC Porto",5,2,0,3,"7:7","0",6]},{"teamId":"11420","cells":[23,"RB Leipzig",5,2,0,3,"8:12","-4",6]},{"teamId":"102","cells":[24,"Villarreal",5,2,0,3,"9:14","-5",6]},{"teamId":"104","cells":[25,"AS Roma",5,1,2,2,"12:10","+2",5]},{"teamId":"493","cells":[26,"Shakhtar Donetsk",5,1,1,3,"4:5","-1",4]},{"teamId":"510","cells":[27,"Viking FK",5,1,1,3,"9:12","-3",4]},{"teamId":"114","cells":[28,"Napoli",5,1,1,3,"8:13","-5",4]},{"teamId":"166","cells":[29,"Lille",5,1,1,3,"6:11","-5",4]},{"teamId":"148","cells":[30,"PSV Eindhoven",5,1,1,3,"4:9","-5",4]},{"teamId":"887","cells":[31,"AEK Athens",5,1,0,4,"5:12","-7",3]},{"teamId":"142","cells":[32,"Feyenoord Rotterdam",5,1,0,4,"4:12","-8",3]},{"teamId":"21922","cells":[33,"Sabah FK",5,1,0,4,"5:14","-9",3]},{"teamId":"175","cells":[34,"Lens",5,1,0,4,"5:19","-14",3]},{"teamId":"494","cells":[35,"Slavia Prague",5,0,1,4,"5:10","-5",1]},{"teamId":"521","cells":[36,"Slovan Bratislava",5,0,0,5,"1:19","-18",0]}]}]},"esp.1":{"updatedAt":"2026-11-30T15:02:34.968Z","groups":[{"name":"2026-27 LALIGA","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"83","cells":[1,"Barcelona",14,13,0,1,"56:16","+40",39]},{"teamId":"1068","cells":[2,"Atlético Madrid",14,11,1,2,"29:12","+17",34]},{"teamId":"86","cells":[3,"Real Madrid",14,11,0,3,"34:13","+21",33]},{"teamId":"244","cells":[4,"Real Betis",14,8,3,3,"21:17","+4",27]},{"teamId":"243","cells":[5,"Sevilla",14,6,4,4,"22:22","0",22]},{"teamId":"89","cells":[6,"Real Sociedad",14,7,1,6,"25:27","-2",22]},{"teamId":"87","cells":[7,"Racing Santander",14,6,2,6,"23:33","-10",20]},{"teamId":"93","cells":[8,"Athletic Club",13,5,4,4,"19:15","+4",19]},{"teamId":"96","cells":[9,"Alavés",14,5,4,5,"20:19","+1",19]},{"teamId":"102","cells":[10,"Villarreal",14,5,3,6,"21:19","+2",18]},{"teamId":"97","cells":[11,"Osasuna",14,4,4,6,"14:24","-10",16]},{"teamId":"88","cells":[12,"Espanyol",13,4,3,6,"14:14","0",15]},{"teamId":"90","cells":[13,"Deportivo",14,3,6,5,"17:22","-5",15]},{"teamId":"101","cells":[14,"Rayo Vallecano",13,4,3,6,"16:22","-6",15]},{"teamId":"85","cells":[15,"Celta Vigo",14,2,7,5,"12:14","-2",13]},{"teamId":"94","cells":[16,"Valencia",14,3,4,7,"10:21","-11",13]},{"teamId":"1538","cells":[17,"Levante",14,2,6,6,"18:25","-7",12]},{"teamId":"2922","cells":[18,"Getafe",13,3,3,7,"8:21","-13",12]},{"teamId":"3751","cells":[19,"Elche",14,2,5,7,"17:24","-7",11]},{"teamId":"99","cells":[20,"Málaga",14,0,5,9,"12:28","-16",5]}]}]},"eng.1":{"updatedAt":"2026-11-30T15:02:34.968Z","groups":[{"name":"2026-27 English Premier League","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"359","cells":[1,"Arsenal",12,9,2,1,"19:9","+10",29]},{"teamId":"382","cells":[2,"Manchester City",12,7,2,3,"24:16","+8",23]},{"teamId":"331","cells":[3,"Brighton & Hove Albion",12,7,1,4,"26:10","+16",22]},{"teamId":"364","cells":[4,"Liverpool",12,6,4,2,"19:11","+8",22]},{"teamId":"349","cells":[5,"AFC Bournemouth",12,6,3,3,"20:15","+5",21]},{"teamId":"337","cells":[6,"Brentford",12,5,5,2,"24:11","+13",20]},{"teamId":"357","cells":[7,"Leeds United",12,5,5,2,"17:9","+8",20]},{"teamId":"367","cells":[8,"Tottenham Hotspur",12,5,3,4,"14:11","+3",18]},{"teamId":"306","cells":[9,"Hull City",12,4,5,3,"16:13","+3",17]},{"teamId":"368","cells":[10,"Everton",12,4,5,3,"13:15","-2",17]},{"teamId":"363","cells":[11,"Chelsea",12,5,1,6,"22:23","-1",16]},{"teamId":"361","cells":[12,"Newcastle United",12,4,4,4,"16:18","-2",16]},{"teamId":"362","cells":[13,"Aston Villa",12,3,6,3,"16:19","-3",15]},{"teamId":"393","cells":[14,"Nottingham Forest",12,3,3,6,"12:17","-5",12]},{"teamId":"373","cells":[15,"Ipswich Town",12,3,3,6,"17:24","-7",12]},{"teamId":"388","cells":[16,"Coventry City",12,4,0,8,"13:24","-11",12]},{"teamId":"370","cells":[17,"Fulham",12,2,5,5,"12:15","-3",11]},{"teamId":"366","cells":[18,"Sunderland",12,2,3,7,"8:19","-11",9]},{"teamId":"360","cells":[19,"Manchester United",12,1,5,6,"14:27","-13",8]},{"teamId":"384","cells":[20,"Crystal Palace",12,2,1,9,"14:30","-16",7]}]}]},"por.1":{"updatedAt":"2026-11-30T15:02:34.968Z","groups":[{"name":"2026-2027 Portuguese Liga","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"437","cells":[1,"FC Porto",12,12,0,0,"29:5","+24",36]},{"teamId":"1929","cells":[2,"Benfica",11,9,1,1,"30:10","+20",28]},{"teamId":"2250","cells":[3,"Sporting CP",12,7,3,2,"24:13","+11",24]},{"teamId":"12215","cells":[4,"Santa Clara",12,7,3,2,"18:8","+10",24]},{"teamId":"3699","cells":[5,"Gil Vicente",12,6,3,3,"14:9","+5",21]},{"teamId":"15784","cells":[6,"Arouca",12,6,3,3,"13:8","+5",21]},{"teamId":"21607","cells":[7,"Académico de Viseu",12,6,2,4,"16:15","+1",20]},{"teamId":"2994","cells":[8,"Braga",11,5,2,4,"13:11","+2",17]},{"teamId":"21613","cells":[9,"Alverca",12,4,3,5,"16:16","0",15]},{"teamId":"3696","cells":[10,"Moreirense",12,4,2,6,"13:20","-7",14]},{"teamId":"12698","cells":[11,"FC Famalicao",11,3,4,4,"15:14","+1",13]},{"teamId":"3472","cells":[12,"C.D. Nacional",12,4,1,7,"13:20","-7",13]},{"teamId":"21610","cells":[13,"Estrela",12,2,5,5,"18:23","-5",11]},{"teamId":"5309","cells":[14,"Vitória de Guimaraes",12,2,4,6,"12:13","-1",10]},{"teamId":"552","cells":[15,"Maritimo",11,2,2,7,"10:23","-13",8]},{"teamId":"21581","cells":[16,"Casa Pia",11,2,2,7,"6:20","-14",8]},{"teamId":"3822","cells":[17,"Rio Ave",12,2,2,8,"9:24","-15",8]},{"teamId":"12216","cells":[18,"Estoril",11,0,2,9,"6:23","-17",2]}]}]},"uefa.nations":{"updatedAt":"2026-11-30T15:02:34.968Z","groups":[{"name":"Group A1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"478","cells":[1,"France",6,4,1,1,"10:6","+4",13]},{"teamId":"459","cells":[2,"Belgium",6,4,0,2,"12:7","+5",12]},{"teamId":"162","cells":[3,"Italy",6,3,1,2,"12:10","+2",10]},{"teamId":"465","cells":[4,"Türkiye",6,0,0,6,"4:15","-11",0]}]},{"name":"Group A2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"481","cells":[1,"Germany",6,3,2,1,"11:3","+8",11]},{"teamId":"449","cells":[2,"Netherlands",6,3,2,1,"14:10","+4",11]},{"teamId":"455","cells":[3,"Greece",6,3,2,1,"6:10","-4",11]},{"teamId":"6757","cells":[4,"Serbia",6,0,0,6,"4:12","-8",0]}]},{"name":"Group A3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"448","cells":[1,"England",6,5,0,1,"19:6","+13",15]},{"teamId":"164","cells":[2,"Spain",6,5,0,1,"16:8","+8",15]},{"teamId":"477","cells":[3,"Croatia",6,2,0,4,"7:17","-10",6]},{"teamId":"450","cells":[4,"Czechia",6,0,0,6,"3:14","-11",0]}]},{"name":"Group A4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"482","cells":[1,"Portugal",6,5,0,1,"13:10","+3",15]},{"teamId":"464","cells":[2,"Norway",6,3,0,3,"12:11","+1",9]},{"teamId":"479","cells":[3,"Denmark",6,3,0,3,"13:11","+2",9]},{"teamId":"578","cells":[4,"Wales",6,1,0,5,"5:11","-6",3]}]},{"name":"Group B1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"475","cells":[1,"Switzerland",6,5,1,0,"15:1","+14",16]},{"teamId":"472","cells":[2,"Slovenia",6,3,2,1,"8:3","+5",11]},{"teamId":"580","cells":[3,"Scotland",6,2,1,3,"5:10","-5",7]},{"teamId":"463","cells":[4,"North Macedonia",6,0,0,6,"1:15","-14",0]}]},{"name":"Group B2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"586","cells":[1,"Northern Ireland",6,3,3,0,"6:1","+5",12]},{"teamId":"480","cells":[2,"Hungary",6,3,2,1,"6:3","+3",11]},{"teamId":"457","cells":[3,"Ukraine",6,2,1,3,"3:6","-3",7]},{"teamId":"584","cells":[4,"Georgia",6,0,2,4,"0:5","-5",2]}]},{"name":"Group B3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"474","cells":[1,"Austria",6,3,3,0,"11:6","+5",12]},{"teamId":"476","cells":[2,"Republic of Ireland",6,2,2,2,"9:5","+4",8]},{"teamId":"18272","cells":[3,"Kosovo",6,1,3,2,"3:7","-4",6]},{"teamId":"461","cells":[4,"Israel",6,0,4,2,"3:8","-5",4]}]},{"name":"Group B4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"466","cells":[1,"Sweden",6,4,2,0,"11:6","+5",14]},{"teamId":"452","cells":[2,"Bosnia-Herzegovina",6,3,2,1,"10:7","+3",11]},{"teamId":"471","cells":[3,"Poland",6,1,2,3,"9:7","+2",5]},{"teamId":"473","cells":[4,"Romania",6,1,0,5,"6:16","-10",3]}]},{"name":"Group C1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"585","cells":[1,"Albania",6,5,0,1,"12:3","+9",15]},{"teamId":"583","cells":[2,"Belarus",6,3,1,2,"7:4","+3",10]},{"teamId":"458","cells":[3,"Finland",6,3,1,2,"16:6","+10",10]},{"teamId":"588","cells":[4,"San Marino",6,0,0,6,"3:25","-22",0]}]},{"name":"Group C2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"6775","cells":[1,"Montenegro",6,5,1,0,"13:6","+7",16]},{"teamId":"445","cells":[2,"Cyprus",6,2,2,2,"7:8","-1",8]},{"teamId":"579","cells":[3,"Armenia",6,1,3,2,"5:6","-1",6]},{"teamId":"456","cells":[4,"Latvia",6,0,2,4,"3:8","-5",2]}]},{"name":"Group C3","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"468","cells":[1,"Slovakia",6,3,3,0,"13:6","+7",12]},{"teamId":"447","cells":[2,"Faroe Islands",6,1,5,0,"8:7","+1",8]},{"teamId":"483","cells":[3,"Moldova",6,2,1,3,"5:10","-5",7]},{"teamId":"2619","cells":[4,"Kazakhstan",6,0,3,3,"8:11","-3",3]}]},{"name":"Group C4","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"470","cells":[1,"Iceland",6,4,2,0,"15:1","+14",14]},{"teamId":"444","cells":[2,"Estonia",6,3,3,0,"5:2","+3",12]},{"teamId":"462","cells":[3,"Bulgaria",6,1,1,4,"4:12","-8",4]},{"teamId":"582","cells":[4,"Luxembourg",6,1,0,5,"2:11","-9",3]}]},{"name":"Group D1","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"453","cells":[1,"Malta",4,2,2,0,"5:3","+2",8]},{"teamId":"587","cells":[2,"Andorra",4,1,1,2,"3:3","0",4]},{"teamId":"16721","cells":[3,"Gibraltar",4,0,3,1,"2:4","-2",3]}]},{"name":"Group D2","cols":["#","Drużyna","M","Z","R","P","Bramki","+/-","Pkt"],"rows":[{"teamId":"581","cells":[1,"Azerbaijan",4,2,2,0,"3:1","+2",8]},{"teamId":"460","cells":[2,"Lithuania",4,2,1,1,"5:3","+2",7]},{"teamId":"589","cells":[3,"Liechtenstein",4,0,1,3,"1:5","-4",1]}]}]},"f1.drivers":{"updatedAt":"2026-11-29T01:35:00.944Z","groups":[{"name":"Kierowcy","cols":["#","Kierowca","Zespół","Wygrane","Pkt"],"rows":[{"cells":[1,"Andrea Kimi Antonelli","Mercedes",9,402]},{"cells":[2,"Max Verstappen","Red Bull",4,304]},{"cells":[3,"Lewis Hamilton","Ferrari",1,267]},{"cells":[4,"George Russell","Mercedes",3,264]},{"cells":[5,"Lando Norris","McLaren",3,264]},{"cells":[6,"Charles Leclerc","Ferrari",1,250]},{"cells":[7,"Oscar Piastri","McLaren",0,167]},{"cells":[8,"Isack Hadjar","Red Bull",0,122]},{"cells":[9,"Liam Lawson","Red Bull",0,89]},{"cells":[10,"Pierre Gasly","Alpine F1 Team",0,52]},{"cells":[11,"Arvid Lindblad","RB F1 Team",0,38]},{"cells":[12,"Franco Colapinto","Alpine F1 Team",0,35]},{"cells":[13,"Oliver Bearman","Haas F1 Team",0,23]},{"cells":[14,"Gabriel Bortoleto","Audi",0,14]},{"cells":[15,"Nico Hülkenberg","Audi",0,14]},{"cells":[16,"Carlos Sainz","Williams",0,11]},{"cells":[17,"Esteban Ocon","Haas F1 Team",0,7]},{"cells":[18,"Fernando Alonso","Aston Martin",0,7]},{"cells":[19,"Alexander Albon","Williams",0,5]},{"cells":[20,"Yuki Tsunoda","RB F1 Team",0,1]},{"cells":[21,"Ryo Hirakawa","Haas F1 Team",0,1]},{"cells":[22,"Lance Stroll","Aston Martin",0,0]},{"cells":[23,"Valtteri Bottas","Cadillac F1 Team",0,0]},{"cells":[24,"Sergio Pérez","Cadillac F1 Team",0,0]},{"cells":[25,"Rafael Camara","Haas F1 Team",0,0]}]}]},"f1.constructors":{"updatedAt":"2026-11-29T01:35:00.944Z","groups":[{"name":"Konstruktorzy","cols":["#","Zespół","Wygrane","Pkt"],"rows":[{"cells":[1,"Mercedes",12,666]},{"cells":[2,"Ferrari",2,517]},{"cells":[3,"Red Bull",4,440]},{"cells":[4,"McLaren",3,431]},{"cells":[5,"RB F1 Team",0,114]},{"cells":[6,"Alpine F1 Team",0,87]},{"cells":[7,"Haas F1 Team",0,31]},{"cells":[8,"Audi",0,28]},{"cells":[9,"Williams",0,16]},{"cells":[10,"Aston Martin",0,7]},{"cells":[11,"Cadillac F1 Team",0,0]}]}]}}}
